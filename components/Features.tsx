@@ -11,7 +11,7 @@ export default function Features() {
   const visual = t.features.items.slice(5);
 
   return (
-    <section className="pb-[160px]">
+    <section id="features" className="pb-[160px]">
       <div className="mx-auto max-w-[1440px] px-5">
         <motion.h2
           initial={{ opacity: 0, y: 16 }}

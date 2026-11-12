@@ -1,7 +1,6 @@
 const zh = {
   nav: {
     devlog: "日志",
-    cta: "GitHub",
   },
   hero: {
     titleA: "随时随地",

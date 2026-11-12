@@ -37,9 +37,7 @@ export default function Hero() {
           className="mt-8 flex justify-center"
         >
           <a
-            href="https://github.com/Yohoia/SayRel"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#features"
             className="inline-flex items-center gap-2 rounded-full bg-dock px-8 py-[14px] text-lg font-semibold text-white transition-opacity hover:opacity-85"
           >
             <Image
