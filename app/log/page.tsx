@@ -88,14 +88,9 @@ const references = [
 ];
 
 function InlineLink({ label, href }: { label: string; href: string }) {
-  let host = "github.com";
-  try {
-    host = new URL(href).hostname.replace(/^www\./, "");
-  } catch {}
-
   return (
     <a className={styles.inlineLink} href={href} target="_blank" rel="noopener noreferrer">
-      <img src={`https://www.google.com/s2/favicons?domain=${host}&sz=64`} alt="" width="16" height="16" loading="lazy" />
+      <span className={styles.linkMark} aria-hidden="true">{label.charAt(0).toUpperCase()}</span>
       <span>{label}</span>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M5.5 5H11v5.5" /></svg>
     </a>
@@ -159,6 +154,7 @@ export default function LogPage() {
         </section>
         <p className={styles.note}>开发记录依据项目提交历史与维护文档整理。提及第三方技术时，链接指向其官方网站或源码；具体服务是否参与处理取决于用户配置。</p>
       </main>
+      <footer className={styles.footer}>© 2026 · SayRel</footer>
     </>
   );
 }

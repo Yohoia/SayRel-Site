@@ -23,7 +23,7 @@
 .techLinks { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 24px; }
 .inlineLink { display: inline-flex; align-items: center; gap: 6px; min-height: 24px; color: #4d4b47; font-size: 13px; line-height: 1.4; text-decoration-color: #c6c3bd; text-underline-offset: 3px; transition: color .18s ease, text-decoration-color .18s ease; }
 .inlineLink:hover, .inlineLink:focus-visible { color: #111; text-decoration-color: #111; }
-.inlineLink img { flex: none; width: 16px; height: 16px; object-fit: contain; border-radius: 3px; }
+.linkMark { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 16px; height: 16px; border-radius: 4px; background: #f0efec; color: #6d6a65; font-size: 9px; font-weight: 700; line-height: 1; }
 .inlineLink svg { width: 12px; height: 12px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.2; opacity: .5; }
 .screenshot { display: block; overflow: hidden; border-radius: 10px; background: #f3f2f0; }
 .screenshot img, .gallery img { display: block; width: 100%; height: auto; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
@@ -58,9 +58,10 @@
 .entryBody li::before { position: absolute; top: .78em; left: 1px; width: 4px; height: 4px; border-radius: 50%; background: #a19e97; content: ""; }
 .entryLinks { display: flex; flex-wrap: wrap; gap: 7px 15px; margin-top: 15px; }
 .entryLinks .inlineLink { color: #62605b; font-size: 12px; }
-.entryLinks .inlineLink img { width: 14px; height: 14px; }
+.entryLinks .linkMark { width: 14px; height: 14px; font-size: 8px; }
 .entryLinks .inlineLink svg { display: none; }
 .note { max-width: 760px; margin: 0 auto; padding: 26px 0 0 48px; color: #77736d; font-size: 12px; line-height: 1.7; }
+.footer { padding: 34px 0 38px; border-top: 1px solid var(--log-line); color: #8a8781; font-size: 13px; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) { .screenshot img, .gallery img, .entryRail span { transition: none; } }
 
@@ -81,4 +82,5 @@
   .entryBody h3 { font-size: 19px; }
   .entrySummary, .entryBody ul { font-size: 14px; }
   .note { padding-left: 28px; }
+  .footer { padding: 26px 0 30px; }
 }
