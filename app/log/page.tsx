@@ -15,7 +15,7 @@ const milestones = [
     title: "收敛首页与应用结构",
     summary: "整理未使用代码与资源，重排首页入口，让口述、翻译、提问、历史和词典的主要路径更清楚。",
     details: ["梳理 Hub 首页布局与案例入口。", "清理遗留实现，为后续功能迭代收拢代码边界。"],
-    links: [{ label: "Go", href: "https://go.dev/", icon: "" }],
+    links: [{ label: "Go", href: "https://go.dev/", icon: "/log/icons/go.svg" }],
   },
   {
     date: "2026.11.10",
@@ -42,7 +42,7 @@ const milestones = [
     summary: "Ask anything 加入联网检索和来源引用，检索服务可分别配置；答案卡保持在其他应用窗口之上。",
     details: ["接入 Firecrawl 与 Tavily 搜索服务，默认关闭并提供连接测试。", "增加静音录音识别和浮层提示，改善录音反馈与答案呈现。"],
     links: [
-      { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "" },
+      { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "/log/icons/firecrawl.svg" },
       { label: "Tavily", href: "https://www.tavily.com/", icon: "/log/icons/tavily.svg" },
     ],
   },
@@ -63,7 +63,7 @@ const milestones = [
     summary: "主窗口、录音状态机、转写与悬浮条接通，形成 SayRel 最初的端到端口述路径。",
     details: ["加入音频采集、麦克风权限、波形反馈与 Swift 原生能力桥接。", "建立服务商配置基础，并按真实桌面应用的使用流程校准主窗口与浮层。"],
     links: [
-      { label: "Go", href: "https://go.dev/", icon: "" },
+      { label: "Go", href: "https://go.dev/", icon: "/log/icons/go.svg" },
       { label: "Swift", href: "https://www.swift.org/", icon: "/log/icons/swift.svg" },
     ],
   },
@@ -73,16 +73,16 @@ const milestones = [
     title: "搭建 mygo 原生应用骨架",
     summary: "建立 Go 应用入口与 Swift helper 加载路径，开始探索适合 SayRel 的 macOS 原生实现。",
     details: ["确定 Go 承担应用与业务编排，Swift 负责需要系统原生能力的桥接。", "将后续工作拆分为原生能力、录音主链路、界面和模型服务等阶段。"],
-    links: [{ label: "Go", href: "https://go.dev/", icon: "" }],
+    links: [{ label: "Go", href: "https://go.dev/", icon: "/log/icons/go.svg" }],
   },
 ];
 
 const references = [
-  { label: "Go", href: "https://go.dev/", icon: "" },
+  { label: "Go", href: "https://go.dev/", icon: "/log/icons/go.svg" },
   { label: "mygo 原生 UI", href: "https://github.com/Yohoia/mygo", icon: "" },
   { label: "Swift", href: "https://www.swift.org/", icon: "/log/icons/swift.svg" },
   { label: "SQLite", href: "https://www.sqlite.org/", icon: "/log/icons/sqlite.svg" },
-  { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "" },
+  { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "/log/icons/firecrawl.svg" },
   { label: "Tavily", href: "https://www.tavily.com/", icon: "/log/icons/tavily.svg" },
   { label: "LiquidType", href: "https://github.com/LuliYanng/LiquidType", icon: "" },
 ];
