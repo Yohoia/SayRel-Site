@@ -24,7 +24,7 @@ const milestones = [
     summary: "口述后的编辑修正可交由当前润写模型分析；通过校验的术语写入个人词典，通知支持撤销。",
     details: ["以独立 Swift helper 复用关键文本处理逻辑，并保留 Go 侧的生命周期编排。", "词条与撤销拒绝状态保存在本地；模型分析需要用户明确开启。"],
     links: [
-      { label: "LiquidType 源码", href: "https://github.com/LuliYanng/LiquidType", icon: "" },
+      { label: "LiquidType 源码", href: "https://github.com/LuliYanng/LiquidType", icon: "/log/icons/liquidtype.png" },
     ],
   },
   {
@@ -33,7 +33,7 @@ const milestones = [
     title: "完善上下文读取与词典学习流程",
     summary: "补齐选中文本和目标应用上下文捕获，继续校准悬浮条、翻译、答案卡等桌面交互。",
     details: ["增加输入快照校验与中文编辑边界处理，降低旧快照或组合输入导致的误判。", "逐项记录与参考产品可见行为的差异，不将不可见的云端算法描述为已复刻。"],
-    links: [{ label: "Typeless", href: "https://www.typeless.com/", icon: "" }],
+    links: [{ label: "Typeless", href: "https://www.typeless.com/", icon: "/log/icons/typeless.png" }],
   },
   {
     date: "2026.11.06",
@@ -79,12 +79,12 @@ const milestones = [
 
 const references = [
   { label: "Go", href: "https://go.dev/", icon: "/log/icons/go.svg" },
-  { label: "mygo 原生 UI", href: "https://github.com/Yohoia/mygo", icon: "" },
+  { label: "mygo 原生 UI", href: "https://github.com/Yohoia/mygo", icon: "/log/icons/mygo.svg" },
   { label: "Swift", href: "https://www.swift.org/", icon: "/log/icons/swift.svg" },
   { label: "SQLite", href: "https://www.sqlite.org/", icon: "/log/icons/sqlite.svg" },
   { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "/log/icons/firecrawl.svg" },
   { label: "Tavily", href: "https://www.tavily.com/", icon: "/log/icons/tavily.svg" },
-  { label: "LiquidType", href: "https://github.com/LuliYanng/LiquidType", icon: "" },
+  { label: "LiquidType", href: "https://github.com/LuliYanng/LiquidType", icon: "/log/icons/liquidtype.png" },
 ];
 
 function InlineLink({ label, href, icon }: { label: string; href: string; icon: string }) {
