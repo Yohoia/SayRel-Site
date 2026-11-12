@@ -4,7 +4,6 @@ import { content } from "@/lib/content";
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Hero() {
   const t = content;
@@ -37,8 +36,10 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-8 flex justify-center"
         >
-          <Link
-            href="/downloads"
+          <a
+            href="https://github.com/Yohoia/SayRel"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-dock px-8 py-[14px] text-lg font-semibold text-white transition-opacity hover:opacity-85"
           >
             <Image
@@ -50,7 +51,7 @@ export default function Hero() {
               aria-hidden
             />
             {t.hero.primary}
-          </Link>
+          </a>
         </motion.div>
       </div>
     </section>

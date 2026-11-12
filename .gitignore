@@ -28,3 +28,4 @@ Thumbs.db
 # Local design-tool state and generated decision artifacts
 /.impeccable/
 /.taste-skill/
+.vercel
