@@ -58,7 +58,9 @@
 .entryBody li::before { position: absolute; top: .78em; left: 1px; width: 4px; height: 4px; border-radius: 50%; background: #a19e97; content: ""; }
 .entryLinks { display: flex; flex-wrap: wrap; gap: 7px 15px; margin-top: 15px; }
 .entryLinks .inlineLink { color: #62605b; font-size: 12px; }
+.linkIcon { flex: none; width: 16px; height: 16px; object-fit: contain; }
 .entryLinks .linkMark { width: 14px; height: 14px; font-size: 8px; }
+.entryLinks .linkIcon { width: 14px; height: 14px; }
 .entryLinks .inlineLink svg { display: none; }
 .note { max-width: 760px; margin: 0 auto; padding: 26px 0 0 48px; color: #77736d; font-size: 12px; line-height: 1.7; }
 .footer { padding: 34px 0 38px; border-top: 1px solid var(--log-line); color: #8a8781; font-size: 13px; text-align: center; }

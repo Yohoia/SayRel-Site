@@ -15,7 +15,7 @@ const milestones = [
     title: "收敛首页与应用结构",
     summary: "整理未使用代码与资源，重排首页入口，让口述、翻译、提问、历史和词典的主要路径更清楚。",
     details: ["梳理 Hub 首页布局与案例入口。", "清理遗留实现，为后续功能迭代收拢代码边界。"],
-    links: [{ label: "Go", href: "https://go.dev/" }],
+    links: [{ label: "Go", href: "https://go.dev/", icon: "" }],
   },
   {
     date: "2026.11.10",
@@ -24,7 +24,7 @@ const milestones = [
     summary: "口述后的编辑修正可交由当前润写模型分析；通过校验的术语写入个人词典，通知支持撤销。",
     details: ["以独立 Swift helper 复用关键文本处理逻辑，并保留 Go 侧的生命周期编排。", "词条与撤销拒绝状态保存在本地；模型分析需要用户明确开启。"],
     links: [
-      { label: "LiquidType 源码", href: "https://github.com/LuliYanng/LiquidType" },
+      { label: "LiquidType 源码", href: "https://github.com/LuliYanng/LiquidType", icon: "" },
     ],
   },
   {
@@ -33,7 +33,7 @@ const milestones = [
     title: "完善上下文读取与词典学习流程",
     summary: "补齐选中文本和目标应用上下文捕获，继续校准悬浮条、翻译、答案卡等桌面交互。",
     details: ["增加输入快照校验与中文编辑边界处理，降低旧快照或组合输入导致的误判。", "逐项记录与参考产品可见行为的差异，不将不可见的云端算法描述为已复刻。"],
-    links: [{ label: "Typeless", href: "https://www.typeless.com/" }],
+    links: [{ label: "Typeless", href: "https://www.typeless.com/", icon: "" }],
   },
   {
     date: "2026.11.06",
@@ -42,8 +42,8 @@ const milestones = [
     summary: "Ask anything 加入联网检索和来源引用，检索服务可分别配置；答案卡保持在其他应用窗口之上。",
     details: ["接入 Firecrawl 与 Tavily 搜索服务，默认关闭并提供连接测试。", "增加静音录音识别和浮层提示，改善录音反馈与答案呈现。"],
     links: [
-      { label: "Firecrawl", href: "https://www.firecrawl.dev/" },
-      { label: "Tavily", href: "https://www.tavily.com/" },
+      { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "" },
+      { label: "Tavily", href: "https://www.tavily.com/", icon: "/log/icons/tavily.svg" },
     ],
   },
   {
@@ -53,7 +53,7 @@ const milestones = [
     summary: "语音结果开始形成完整工作流：首次设置、交互练习、历史回放与重新处理都进入应用。",
     details: ["历史记录支持音频播放、导出和重新转写；首页加入本地统计与活动热力图。", "服务商 API 凭据迁移到加密 SQLite，采用 AES-256-GCM 保护。"],
     links: [
-      { label: "SQLite", href: "https://www.sqlite.org/" },
+      { label: "SQLite", href: "https://www.sqlite.org/", icon: "/log/icons/sqlite.svg" },
     ],
   },
   {
@@ -63,8 +63,8 @@ const milestones = [
     summary: "主窗口、录音状态机、转写与悬浮条接通，形成 SayRel 最初的端到端口述路径。",
     details: ["加入音频采集、麦克风权限、波形反馈与 Swift 原生能力桥接。", "建立服务商配置基础，并按真实桌面应用的使用流程校准主窗口与浮层。"],
     links: [
-      { label: "Go", href: "https://go.dev/" },
-      { label: "Swift", href: "https://www.swift.org/" },
+      { label: "Go", href: "https://go.dev/", icon: "" },
+      { label: "Swift", href: "https://www.swift.org/", icon: "/log/icons/swift.svg" },
     ],
   },
   {
@@ -73,24 +73,28 @@ const milestones = [
     title: "搭建 mygo 原生应用骨架",
     summary: "建立 Go 应用入口与 Swift helper 加载路径，开始探索适合 SayRel 的 macOS 原生实现。",
     details: ["确定 Go 承担应用与业务编排，Swift 负责需要系统原生能力的桥接。", "将后续工作拆分为原生能力、录音主链路、界面和模型服务等阶段。"],
-    links: [{ label: "Go", href: "https://go.dev/" }],
+    links: [{ label: "Go", href: "https://go.dev/", icon: "" }],
   },
 ];
 
 const references = [
-  { label: "Go", domain: "go.dev", href: "https://go.dev/" },
-  { label: "mygo 原生 UI", domain: "github.com", href: "https://github.com/Yohoia/mygo" },
-  { label: "Swift", domain: "swift.org", href: "https://www.swift.org/" },
-  { label: "SQLite", domain: "sqlite.org", href: "https://www.sqlite.org/" },
-  { label: "Firecrawl", domain: "firecrawl.dev", href: "https://www.firecrawl.dev/" },
-  { label: "Tavily", domain: "tavily.com", href: "https://www.tavily.com/" },
-  { label: "LiquidType", domain: "github.com", href: "https://github.com/LuliYanng/LiquidType" },
+  { label: "Go", href: "https://go.dev/", icon: "" },
+  { label: "mygo 原生 UI", href: "https://github.com/Yohoia/mygo", icon: "" },
+  { label: "Swift", href: "https://www.swift.org/", icon: "/log/icons/swift.svg" },
+  { label: "SQLite", href: "https://www.sqlite.org/", icon: "/log/icons/sqlite.svg" },
+  { label: "Firecrawl", href: "https://www.firecrawl.dev/", icon: "" },
+  { label: "Tavily", href: "https://www.tavily.com/", icon: "/log/icons/tavily.svg" },
+  { label: "LiquidType", href: "https://github.com/LuliYanng/LiquidType", icon: "" },
 ];
 
-function InlineLink({ label, href }: { label: string; href: string }) {
+function InlineLink({ label, href, icon }: { label: string; href: string; icon: string }) {
   return (
     <a className={styles.inlineLink} href={href} target="_blank" rel="noopener noreferrer">
-      <span className={styles.linkMark} aria-hidden="true">{label.charAt(0).toUpperCase()}</span>
+      {icon ? (
+        <img className={styles.linkIcon} src={icon} alt="" width="16" height="16" loading="lazy" />
+      ) : (
+        <span className={styles.linkMark} aria-hidden="true">{label.charAt(0).toUpperCase()}</span>
+      )}
       <span>{label}</span>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M5.5 5H11v5.5" /></svg>
     </a>
@@ -115,7 +119,7 @@ export default function LogPage() {
             <h2 id="snapshot-title">把说出的想法，写进正在使用的应用。</h2>
             <p>SayRel 是一款仍在开发中的 macOS 语音输入应用。按下快捷键即可口述、翻译或提问；语音识别与文本处理服务可分别选择，历史与词典数据保存在本地。</p>
             <div className={styles.techLinks}>
-              {references.map((item) => <InlineLink key={item.label} label={item.label} href={item.href} />)}
+              {references.map((item) => <InlineLink key={item.label} {...item} />)}
             </div>
           </div>
           <a className={styles.screenshot} href="/log/sayrel-home.png" target="_blank" rel="noreferrer" aria-label="在新标签页查看 SayRel 主窗口高清截图">
